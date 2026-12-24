@@ -12,7 +12,7 @@ body:
     id: title
     attributes:
       label: Project name
-      placeholder: Expense Tracker
+      placeholder: Start Page
     validations:
       required: true
   - type: input

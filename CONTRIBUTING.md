@@ -20,7 +20,7 @@ You don't need to be an expert. You don't even need to know Git. If you can writ
 A pull request is a way to say "here's a change, would you add it?" If you get stuck on any step, say so on Discord or in the PR. Someone will walk you through it.
 
 1. **Fork the repo.** Click **Fork** at the top right. This makes your own copy.
-2. **Copy the template.** In your fork, open `projects/_template/README.md`, copy it into a new folder named after your project: `projects/<your-project-name>/README.md` (lowercase, hyphens, for example `expense-tracker`). You can do this in your browser with **Add file, Create new file**.
+2. **Copy the template.** In your fork, open `projects/_template/README.md`, copy it into a new folder named after your project: `projects/<your-project-name>/README.md` (lowercase, hyphens, for example `start-page`). You can do this in your browser with **Add file, Create new file**.
 3. **Fill it in.** Follow the Project Card. Required: name, one-liner, category, status, what it does, and the "safe to share" tick. Everything else is optional.
 4. **Add pictures (optional).** Put them in `projects/<your-project-name>/screenshots/`.
 5. **Open the pull request.** Click **Contribute**, then **Open pull request**, and fill in the short checklist.

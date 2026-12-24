@@ -2,7 +2,7 @@
 
 > Technology is better when we build it together.
 
-A friendly place to share HomeLab and vibe-coding projects, from a first Expense Tracker to a rack in a closet. Beginners welcome.
+A friendly place to share HomeLab and vibe-coding projects, from a first web page to a rack in a closet. Beginners welcome.
 
 Part of the [OtterLab](https://otterlab.click) community. Chat with us on [Discord](https://discord.gg/nRgB8ARJ66).
 
@@ -20,10 +20,10 @@ Unfinished and messy is welcome. A short card is a good card.
 
 | Project | Good for |
 |---|---|
-| Expense Tracker | Your first vibe-coded app |
-| Monthly Budget | A spreadsheet that does something useful |
-| Home Inventory | A first self-hosted app |
-| Recipe Gathering | Collecting and searching what you already have |
+| Start Page | Your first vibe-coded app |
+| Photo Renamer | A small script that saves you time |
+| Network Ad Blocker | A first self-hosted app |
+| Gadget Status Page | Keeping an eye on the devices at home |
 
 ## Projects
 
@@ -31,8 +31,7 @@ Unfinished and messy is welcome. A short card is a good card.
 
 | Project | One-liner | Category | Status | Author |
 |---|---|---|---|---|
-| [Recipe Gathering](projects/recipe-gathering/) | Searchable recipes with a weekly meal plan and shopping list | Vibe coding | Working | [OtterLab](https://github.com/heyotterlab) |
-| [Monthly Budget](projects/monthly-budget/) | A private dashboard that turns statements and pay stubs into numbers | Home and life | Working | [OtterLab](https://github.com/heyotterlab) |
+| *Be the first!* | | | | |
 
 ## Ground rules
 
