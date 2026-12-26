@@ -39,4 +39,6 @@ Be kind. No gatekeeping. Never post secrets. Read the [Code of Conduct](CODE_OF_
 
 ## License
 
-Repo-level files (this README, templates and guides): see `LICENSE`. Each project is licensed by its author, as stated in its own README.
+- **Guides written by OtterLab**, like the [contributing guide](CONTRIBUTING.md): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt them, even commercially. Just credit OtterLab, link the license and say if you changed anything.
+- **Code, templates and the other repo-level files:** MIT. See [LICENSE](LICENSE).
+- **Community projects** (each folder in `projects/`): licensed by their authors, as stated in each project's own README.

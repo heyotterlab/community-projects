@@ -39,6 +39,7 @@ If you slip, it's okay. Rotate the key first (deleting the file is **not** enoug
 - Choose a license for your project. **MIT** is a fine, beginner-friendly default for code. Use **CC BY 4.0** for a written guide. Not sure? Pick MIT and say so in the README.
 - Credit your sources. If you used someone else's code, guide or idea, link them.
 - Used an AI assistant? Great. Say so in the card, and make sure you've run what it wrote.
+- This guide, and other guides written by OtterLab, are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit. The repo's own code and templates are MIT.
 
 (This is a starting point, not legal advice.)
 
