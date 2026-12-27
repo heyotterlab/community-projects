@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | HomeLab |
-| **Status** | In progress |
+| **Status** | Working |
 | **Difficulty** | Starter |
 | **AI-assisted** | Yes |
 | **Author** | [OtterLab](https://github.com/heyotterlab) |
@@ -62,6 +62,15 @@ It checks your router, printer, NAS (a small always-on computer that stores your
 - **Keep it on your home network.** Don't open it to the internet. Anyone who can reach the status page can read it without logging in.
 - **Red doesn't always mean broken.** Some gadgets sleep, and some ignore pings, including many Windows computers.
 - **Addresses can change.** If a gadget turns red for no reason, check whether your router gave it a new one. Many routers can reserve an address for a gadget.
+
+## What we learned
+
+- **The first question is about a database.** Uptime Kuma asks before you've even made a login. SQLite is the one to pick for a home setup, because there's nothing else to install.
+- **The status page has no login.** That's handy for everyone at home, and it's why we keep it off the internet.
+
+## What we'd love help with
+
+What's the first gadget you'd watch?
 
 ## Links and credits
 

@@ -23,7 +23,7 @@ Unfinished and messy is welcome. A short card is a good card.
 | [Start Page](projects/start-page/) | Your first vibe-coded app |
 | Photo Renamer | A small script that saves you time |
 | Network Ad Blocker | A first self-hosted app |
-| Gadget Status Page | Keeping an eye on the devices at home |
+| [Gadget Status Page](projects/gadget-status-page/) | Keeping an eye on the devices at home |
 
 ## Projects
 
@@ -31,6 +31,7 @@ Unfinished and messy is welcome. A short card is a good card.
 
 | Project | One-liner | Category | Status | Author |
 |---|---|---|---|---|
+| [Gadget Status Page](projects/gadget-status-page/) | A page on your home network that shows which of your gadgets are up | HomeLab | Working | [OtterLab](https://github.com/heyotterlab) |
 | [Start Page](projects/start-page/) | One web page with your favorite links, a search box and a clock | Vibe coding | Working | [OtterLab](https://github.com/heyotterlab) |
 
 ## Ground rules
