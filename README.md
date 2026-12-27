@@ -20,7 +20,7 @@ Unfinished and messy is welcome. A short card is a good card.
 
 | Project | Good for |
 |---|---|
-| Start Page | Your first vibe-coded app |
+| [Start Page](projects/start-page/) | Your first vibe-coded app |
 | Photo Renamer | A small script that saves you time |
 | Network Ad Blocker | A first self-hosted app |
 | Gadget Status Page | Keeping an eye on the devices at home |
@@ -31,7 +31,7 @@ Unfinished and messy is welcome. A short card is a good card.
 
 | Project | One-liner | Category | Status | Author |
 |---|---|---|---|---|
-| *Be the first!* | | | | |
+| [Start Page](projects/start-page/) | One web page with your favorite links, a search box and a clock | Vibe coding | Working | [OtterLab](https://github.com/heyotterlab) |
 
 ## Ground rules
 
