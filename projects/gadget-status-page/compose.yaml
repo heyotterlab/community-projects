@@ -1,0 +1,10 @@
+# Runs Uptime Kuma, the app that watches your gadgets.
+# Start it with: docker compose up -d
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    restart: unless-stopped # Comes back by itself after a restart
+    volumes:
+      - ./data:/app/data # Your settings live in the "data" folder next to this file
+    ports:
+      - "3001:3001" # Open http://localhost:3001 in your browser
