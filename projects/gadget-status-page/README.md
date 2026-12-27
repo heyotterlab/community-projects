@@ -21,13 +21,13 @@ It checks your router, printer, NAS (a small always-on computer that stores your
 
 ## Built with
 
-- **Hardware:** a computer that stays on. An old laptop, a mini PC or a Raspberry Pi all work.
+- **Hardware:** a computer that stays on. An old laptop, a mini PC or a Raspberry Pi all work. (A Raspberry Pi uses [Docker Engine](https://docs.docker.com/engine/install/) instead of Docker Desktop.)
 - **Software:** [Uptime Kuma](https://github.com/louislam/uptime-kuma), a free open source monitoring app, running in [Docker](https://docs.docker.com/get-started/get-docker/), a tool that runs an app in its own tidy box
 - **AI assistant:** Claude, for the write-up and the test run
 
 ## How to try it
 
-**You'll need:** a computer that stays on, with Docker installed, and the addresses of two or three gadgets. Your router's app or settings page usually lists them. They look like `192.168.1.20`.
+**You'll need:** a computer that stays on, with Docker installed (our [Docker Desktop guide](../../guides/install-docker-desktop.md) walks you through it on Windows, macOS and Linux), and the addresses of two or three gadgets. Your router's app or settings page usually lists them. They look like `192.168.1.20`.
 
 **Start it:**
 
@@ -58,6 +58,7 @@ It checks your router, printer, NAS (a small always-on computer that stores your
 
 ## Good to know
 
+- **Keep it running.** Turn on **Start Docker Desktop when you sign in to your computer** in Docker's settings, and stop the computer from going to sleep.
 - **Keep it on your home network.** Don't open it to the internet. Anyone who can reach the status page can read it without logging in.
 - **Red doesn't always mean broken.** Some gadgets sleep, and some ignore pings, including many Windows computers.
 - **Addresses can change.** If a gadget turns red for no reason, check whether your router gave it a new one. Many routers can reserve an address for a gadget.
