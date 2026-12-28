@@ -60,7 +60,7 @@ If you see or experience something that breaks this code, tell a maintainer priv
 
 Reports are handled privately and taken seriously, and we do not reveal who reported. Nobody will be penalized for a good-faith report, even if it turns out there was no violation. We aim to acknowledge a report within 24 hours on weekdays and within 3 days at the latest. This is a small volunteer project, so it may sometimes take longer, and we will say so. If someone may be in danger, say so in your report and contact emergency services if the danger is immediate.
 
-**If the report is about a maintainer.** A maintainer does not decide a report about themselves, a close friend, or someone they work with. Email conduct@otterlab.click and say that the report concerns a maintainer. An independent reviewer, a community member who has no tie to the people involved, reviews the report and decides what happens. To find one, a moderator posts a short call for a volunteer in `#general` that says only that a review is needed. It does not name anyone or describe the report. If nobody volunteers within 24 hours, a reviewer is chosen at random from members who were active in the community in the last 24 hours. For the draw, a moderator uses a bot to pick one member at random from the "Recently Active" role, which a bot keeps to members who posted or joined voice in the last 24 hours. If the member drawn has a tie to the people involved, or declines, the draw is repeated. The moderator then posts how many members held the role, how many draws it took, and who accepted, without the report details, so the pick can be checked. The reviewer keeps the report confidential and is told what to do with it.
+**If the report is about a maintainer.** A maintainer does not decide a report about themselves, a close friend, or someone they work with. Email conduct@otterlab.click and say that the report concerns a maintainer. An independent reviewer, a community member who has no tie to the people involved, reviews the report and decides what happens. The reviewer keeps the report confidential.
 
 ## What happens next
 
@@ -77,7 +77,7 @@ Repeated problems move up a level. Level 4 skips the earlier steps. Maintainers 
 
 ## Appeals
 
-Email conduct@otterlab.click within 14 days of a level 2, 3 or 4 action. Another maintainer takes a second look when there is one, and replies within 7 days. One appeal per action. Level 4 blocks are rarely reversed.
+Email conduct@otterlab.click within 14 days of a level 2, 3 or 4 action. Someone who did not make the original decision takes a second look, and you get a reply within 7 days. One appeal per action. Level 4 blocks are rarely reversed.
 
 ## Changes
 
