@@ -1,0 +1,35 @@
+name: Announce new projects
+
+# Posts in Discord once, when a new project folder is merged into main.
+# Edits, fixes and working branches stay quiet.
+#
+# Needs one repository secret, DISCORD_WEBHOOK_URL: the plain webhook URL from Discord,
+# without "/github" at the end. Never put the URL in this file.
+
+on:
+  push:
+    branches: [main]
+    paths: ["projects/**"]
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Project folder to announce by hand, such as start-page"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 .github/scripts/announce_new_projects.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE: ${{ github.event.before }}
+          FOLDER: ${{ inputs.folder }}
